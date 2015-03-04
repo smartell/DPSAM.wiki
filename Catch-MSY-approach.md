@@ -36,7 +36,8 @@ calcSteepnessBo <- function(stock)
 		phiq  <- sum(lz*qa*wa)
 		reck  <- phie/phif - (fmsy*phiq*phie/phif^2*dphie.df) / (phiq+fmsy*dphiq.df)
 
-		re 	   <- msy / (fmsy*phiq)
+                #Equilibrium recruitment
+		re     <- msy / (fmsy*phiq)
 		ro     <- re*(reck-1.0)/(reck-phie/phif)
 		bo     <- ro * phie
 		spr    <- phif/phie

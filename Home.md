@@ -8,5 +8,4 @@ DPSAM is a collection of tools for Data Poor Stock Assessment Methods.  The comp
 
 ----
 
-Hi this is an equation $$y  = \int x dx$$ where $dx$ is the change in
-$x$. Good luck.
+Hi this is an equation \[y  = \int x dx\] where \(dx\) is the change in \(x\). Good luck.
